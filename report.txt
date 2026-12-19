@@ -1,0 +1,7 @@
+Rocky - Dog - Foster: 2 weeks
+Snowball - Rabbit - Foster: 12 weeks
+Piko - Bird
+Mochi - Cat
+Luna - Cat
+
+Total Pets: 5
